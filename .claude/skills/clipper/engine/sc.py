@@ -377,7 +377,7 @@ def transcribe_range(project, t0, t1, language=None):
     tr['words'] = ws; json.dump(tr, open(tp, 'w')); return tr
 
 SWEARS = re.compile(r"^(fuck\w*|shit\w*|bitch\w*|ass(hole)?|dick|cunt|motherfuck\w*|bullshit|damn)$", re.I)
-HALLU = re.compile(r"(thanks? for watching|subscribe|like and share|see you in the next|subtitles by|amara\.org)", re.I)
+HALLU = re.compile(r"(thanks? for watching|\bsubscribe\b|like and share|see you in the next|subtitles by|amara\.org)", re.I)
 
 def settings():
     p = os.path.join(detect.HOME, 'settings.json')
