@@ -207,8 +207,10 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     ev = []
     if style.get('off'): words = []                                # titles only, no captions
     phrases, cur = [], []
+    wide = lambda ws: st['size'] * (.72 * sum(len(x['w']) for x in ws) + .3 * (len(ws) - 1))   # rough width of a caption line in px
     for w in words:
-        if cur and (len(cur) >= st['maxw'] or w.get('brk') or w['s'] - cur[-1]['e'] > .45 or re.search(r'[.?!,]$', cur[-1]['w'])): phrases.append(cur); cur = []
+        if cur and (len(cur) >= st['maxw'] or w.get('brk') or w['s'] - cur[-1]['e'] > .45 or re.search(r'[.?!,]$', cur[-1]['w'])
+                    or wide(cur + [w]) * grow / 100 > W - 120): phrases.append(cur); cur = []   # never wider than the screen
         cur.append(w)
     if cur: phrases.append(cur)
     for n_, p in enumerate(phrases):
