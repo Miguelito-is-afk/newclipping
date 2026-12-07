@@ -1,0 +1,162 @@
+{
+ "layout": "auto",
+ "censor": true,
+ "prompt": "GTA 6, myth, myth busted, myth confirmed, Jason, LeBron James, NPC, God mode, Foltyn",
+ "clips": [
+  {
+   "name": "01_snake_trunk",
+   "cuts": [
+    [
+     656.3,
+     661.6
+    ],
+    [
+     698.5,
+     705.4
+    ],
+    [
+     714.6,
+     735.45
+    ]
+   ],
+   "hook": "Never check car *trunks* in GTA 6",
+   "title": "a snake was hiding in a gta 6 car trunk \ud83d\udc0d",
+   "caption": "@klfoltyn the snake myth is REAL \ud83d\udc0d #gta6 #gtamyths #gaming #fyp",
+   "judge": {
+    "hook": 9,
+    "payoff": 9,
+    "standalone": 9,
+    "emotion": 8,
+    "share": 9
+   },
+   "why": "doubts the myth, then a snake jumps out of the trunk"
+  },
+  {
+   "name": "02_unkillable_npc",
+   "cuts": [
+    [
+     79.9,
+     84.0
+    ],
+    [
+     176.2,
+     212.6
+    ]
+   ],
+   "hook": "This GTA 6 NPC can't *die*",
+   "title": "there's an npc in gta 6 you literally can't kill \ud83d\udc80",
+   "caption": "@klfoltyn this npc has god mode \ud83d\udc80 #gta6 #gtamyths #gaming #fyp",
+   "judge": {
+    "hook": 9,
+    "payoff": 8,
+    "standalone": 8,
+    "emotion": 8,
+    "share": 8
+   },
+   "why": "finds the god-mode NPC, shots do nothing, the NPC wins",
+   "fix": {
+    "mode": "God mode"
+   }
+  },
+  {
+   "name": "03_tiger",
+   "in": 550.0,
+   "out": 574.0,
+   "snap": false,
+   "hook": "Will the GTA 6 tiger *eat* you?",
+   "title": "testing if the gta 6 tiger will eat you \ud83d\udc2f",
+   "caption": "@klfoltyn the tiger won't eat you... right? \ud83d\udc2f #gta6 #gtamyths #gaming #fyp",
+   "judge": {
+    "hook": 8,
+    "payoff": 8,
+    "standalone": 8,
+    "emotion": 8,
+    "share": 8
+   },
+   "why": "walks up to a tiger trusting the myth, gets pounced"
+  },
+  {
+   "name": "04_basketball",
+   "cuts": [
+    [
+     213.1,
+     221.2
+    ],
+    [
+     236.3,
+     248.4
+    ],
+    [
+     255.0,
+     267.4
+    ]
+   ],
+   "hook": "GTA 6 basketballs hit *hard*",
+   "title": "you can knock people down with a basketball in gta 6 \ud83c\udfc0",
+   "caption": "@klfoltyn what's round and bounces? \ud83c\udfc0 #gta6 #gtamyths #gaming #fyp",
+   "judge": {
+    "hook": 8,
+    "payoff": 8,
+    "standalone": 9,
+    "emotion": 7,
+    "share": 8
+   },
+   "why": "basketball joke into a knockdown, then a LeBron throw",
+   "fix": {
+    "baskets": "basketball,",
+    "off,": ""
+   }
+  },
+  {
+   "name": "05_talk_to_cops",
+   "cuts": [
+    [
+     743.4,
+     747.7
+    ],
+    [
+     790.7,
+     807.3
+    ]
+   ],
+   "hook": "Can you *talk* your way out?",
+   "title": "trying to talk to the cops in gta 6 to lose a star \ud83d\ude94",
+   "caption": "@klfoltyn officer it's a big misunderstanding \ud83d\ude94 #gta6 #gtamyths #gaming #fyp",
+   "judge": {
+    "hook": 7,
+    "payoff": 7,
+    "standalone": 8,
+    "emotion": 7,
+    "share": 7
+   },
+   "why": "tries to talk it out with the cops, instant myth busted",
+   "fix": {
+    "miss": "myth"
+   }
+  },
+  {
+   "name": "06_jet_to_space",
+   "cuts": [
+    [
+     7.7,
+     11.4
+    ],
+    [
+     43.0,
+     67.9
+    ]
+   ],
+   "hook": "Flying a jet to *space* in GTA 6",
+   "title": "can you fly a fighter jet into space in gta 6? \ud83d\ude80",
+   "caption": "@klfoltyn going to mars \ud83d\ude80 #gta6 #gtamyths #gaming #fyp",
+   "judge": {
+    "hook": 8,
+    "payoff": 6,
+    "standalone": 8,
+    "emotion": 6,
+    "share": 6
+   },
+   "why": "fighter jet straight up, the game drags it back down"
+  }
+ ]
+}
