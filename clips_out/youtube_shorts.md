@@ -1,174 +1,73 @@
-# YouTube Shorts posts: Foltyn "I Found AREA 51 In GTA 6"
+# YouTube Shorts captions: Foltyn Area 51 (GTA 6)
 
-Campaign rules covered: @FoltynFamily is tagged on the first line of every description, nothing is negative toward Foltyn, no outside logos, every caption is unique, and quotes are only words he really said. Clips are in English for a T1 (US/UK/CA/AU) audience.
-
-## Settings for every upload
-- **Upload from:** your own main channel (not a low-engagement account). Post it as a normal Short: no collab post, no story share.
-- **Category:** Gaming
-- **Audience:** No, it's not made for kids
-- **Language:** English
-- **Altered or synthetic content:** No
-- **Game title:** Grand Theft Auto VI
-- **Comments:** On (comments count toward the 0.75% engagement minimum)
-- **Schedule:** Post 02 first, then one or two a day in the order below. Good times are 12:00–15:00 or 18:00–21:00 US Eastern.
-- **After posting:** pin a comment (suggestions below) to get replies going.
+Post in this order (best first). Per the campaign guide, @FoltynFamily is the first line of every description. Don't share these to your story or post them as a collab.
 
 ---
 
-## 1. `02_alien_reveal.mp4` (33 s, score 87)
-
+## 1. 02_alien_reveal.mp4
 **Title**
-```
-He Found a REAL Alien Under Area 51 in GTA 6 👽 #shorts
-```
+there's a real alien hidden under area 51 in gta 6 👽
 
 **Description**
-```
-@FoltynFamily found a real alien hiding under Area 51 in GTA 6 👽🥛
-
-Put the milk in, and THIS is what came out... then the alarms went off 🚨
-
-Full video on @FoltynFamily's channel!
-
-#gta6 #gta #area51 #alien #gaming #shorts
-```
-
-**Tags:** gta 6, gta vi, gta 6 area 51, gta 6 alien, gta 6 easter egg, gta 6 secrets, foltyn, foltyn gaming, area 51, alien easter egg
-
-**Pinned comment:** `What would YOU name the alien? 👽👇`
+@FoltynFamily cracked his way into the area 51 basement, put milk in the machine and THIS came out… 🥛👽 would you pick him up?
+#gta6 #gtavi #foltyn #gaming #area51
 
 ---
 
-## 2. `05_jumpscare.mp4` (19 s, score 82)
-
+## 2. 05_jumpscare.mp4
 **Title**
-```
-The Area 51 Basement in GTA 6 Is Way Too Dark 😬 #shorts
-```
+the area 51 basement in gta 6 is way too dark 😬
 
 **Description**
-```
-@FoltynFamily went down into the Area 51 basement in GTA 6 😬
-
-"There's no going back. Keep going forward." 🔦
-
-Would you go down there alone? 👇
-
-#gta6 #gta #area51 #scary #gaming #shorts
-```
-
-**Tags:** gta 6, gta vi, gta 6 area 51, gta 6 scary, gta 6 jumpscare, gta 6 easter egg, foltyn, foltyn gaming, area 51 basement
-
-**Pinned comment:** `Would you go in there alone? Yes or no 👇`
+@FoltynFamily took the elevator down into area 51 and the doors shut behind him… no going back 😬 would you keep walking?
+#gta6 #gtavi #foltyn #gaming #gtamyths
 
 ---
 
-## 3. `03_dont_take_him.mp4` (22 s, score 81)
-
+## 3. 03_dont_take_him.mp4
 **Title**
-```
-The GTA 6 Aliens Came Back For Him 😭 #shorts
-```
+the gta 6 aliens came back for their baby 😭
 
 **Description**
-```
-@FoltynFamily got way too attached to the GTA 6 alien 😭👽
-
-"I gave you milk and this is how you repay me?" 💔
-
-#gta6 #gta #alien #area51 #gaming #shorts
-```
-
-**Tags:** gta 6, gta vi, gta 6 alien, gta 6 ufo, gta 6 cutscene, gta 6 easter egg, foltyn, foltyn gaming, alien abduction
-
-**Pinned comment:** `Justice for the alien 😭 Who else wanted to keep him?`
+@FoltynFamily saved an alien from area 51, gave him milk… then the light came down and took him away 😭🛸 would you let him go?
+#gta6 #gtavi #foltyn #gaming #gtaeastereggs
 
 ---
 
-## 4. `04_code_works.mp4` (16 s, score 81)
-
+## 4. 04_code_works.mp4
 **Title**
-```
-The Secret Area 51 Door Code in GTA 6 Actually Works 🔓 #shorts
-```
+the secret area 51 door code actually works in gta 6 🔓
 
 **Description**
-```
-@FoltynFamily tried the secret Area 51 door code in GTA 6... and it WORKED 🔓
-
-"Alien, I'm coming for you." 👽
-
-Did you know this code? 👇
-
-#gta6 #gta #area51 #gta6secrets #gaming #shorts
-```
-
-**Tags:** gta 6, gta vi, gta 6 area 51 code, gta 6 secret code, gta 6 easter egg, gta 6 secrets, foltyn, foltyn gaming, area 51
-
-**Pinned comment:** `Did you know about this code before? 🔓👇`
+@FoltynFamily tried code after code on the restricted area 51 keypad until one finally opened it 🔓 what do you think is down there?
+#gta6 #gtavi #foltyn #gaming #area51
 
 ---
 
-## 5. `01_abducted.mp4` (20 s, score 79)
-
+## 5. 01_abducted.mp4
 **Title**
-```
-You Can Actually Get Abducted by Aliens in GTA 6 👽 #shorts
-```
+you can actually get abducted by aliens in gta 6 👽
 
 **Description**
-```
-@FoltynFamily showed how you can get abducted by aliens in GTA 6 👽🛸
-
-The car vanished... then the lights came 😳
-
-#gta6 #gta #ufo #alien #gaming #shorts
-```
-
-**Tags:** gta 6, gta vi, gta 6 abduction, gta 6 ufo, gta 6 aliens, gta 6 easter egg, gta 6 secrets, foltyn, foltyn gaming
-
-**Pinned comment:** `What would you do if this happened in real life? 🛸👇`
+@FoltynFamily went out after midnight to test the alien myth, the car vanished and then the light hit… 🛸 would you go anywhere near that car?
+#gta6 #gtavi #foltyn #gaming #gtamyths
 
 ---
 
-## 6. `06_400_uber.mp4` (17 s, score 79)
-
+## 6. 06_400_uber.mp4
 **Title**
-```
-The Most Expensive Uber Ever in GTA 6 💀 #shorts
-```
+he paid $400 for a gta 6 uber and the driver never came 💀
 
 **Description**
-```
-@FoltynFamily paid $400 for a GTA 6 ride... and the driver couldn't even find him 💀
-
-Area 51 is THAT restricted 😂
-
-#gta6 #gta #gaming #funny #shorts
-```
-
-**Tags:** gta 6, gta vi, gta 6 uber, gta 6 ride app, gta 6 funny, gta 6 area 51, foltyn, foltyn gaming
-
-**Pinned comment:** `$400 and no ride 💀 Would you pay it?`
+@FoltynFamily booked a $400 ride out of area 51 and the driver couldn't even find him 💀 would you pay that much?
+#gta6 #gtavi #foltyn #gaming #gtafunny
 
 ---
 
-## 7. `07_alien_tape.mp4` (23 s, score 78)
-
+## 7. 07_alien_tape.mp4
 **Title**
-```
-The Area 51 Research Tape in GTA 6 Is Wild 📼 #shorts
-```
+the secret area 51 lab tape in gta 6 is wild 📼
 
 **Description**
-```
-@FoltynFamily played the secret Area 51 research tape in GTA 6 📼👽
-
-"That means he poops through his skin" 💀
-
-#gta6 #gta #area51 #alien #gaming #shorts
-```
-
-**Tags:** gta 6, gta vi, gta 6 area 51, gta 6 alien tape, gta 6 easter egg, gta 6 secrets, foltyn, foltyn gaming
-
-**Pinned comment:** `What do you think they were studying down there? 📼👇`
+@FoltynFamily powered up the hidden area 51 lab and the research tape started playing… 📼 would you press play?
+#gta6 #gtavi #foltyn #gaming #gtaeastereggs
