@@ -1,0 +1,129 @@
+{
+ "layout": "auto",
+ "censor": true,
+ "prompt": "GTA 6, Lucia, Jason, Area 51, Ronald, Foltyn, UFO, aliens",
+ "clips": [
+  {
+   "name": "01_abducted",
+   "in": 191.0,
+   "out": 215.0,
+   "peak": 205,
+   "hook": "GTA 6 aliens *took* him",
+   "title": "You can actually get abducted in GTA 6 \ud83d\udc7d",
+   "caption": "@klfoltyn GTA 6 has a real alien abduction \ud83d\udc7d #gta6 #gta #gaming #fyp",
+   "judge": {
+    "hook": 8,
+    "payoff": 8,
+    "standalone": 7,
+    "emotion": 8,
+    "share": 8
+   },
+   "why": "car vanishes, blinding light, wakes up in a field: the whole abduction in 20 s"
+  },
+  {
+   "name": "02_alien_reveal",
+   "in": 818.0,
+   "out": 851.0,
+   "peak": 828,
+   "hook": "There's an alien in *Area 51*",
+   "title": "He found an ALIEN under Area 51 in GTA 6",
+   "caption": "@klfoltyn the milk was the key all along \ud83e\udd5b\ud83d\udc7d #gta6 #area51 #gaming #fyp",
+   "judge": {
+    "hook": 9,
+    "payoff": 9,
+    "standalone": 7,
+    "emotion": 8,
+    "share": 9
+   },
+   "why": "milk goes in, a real alien comes out, alarms go off",
+   "snap": false
+  },
+  {
+   "name": "03_dont_take_him",
+   "in": 901.8,
+   "out": 923.5,
+   "peak": 906,
+   "hook": "The aliens came *back* for him",
+   "title": "He got attached to the GTA 6 alien \ud83d\ude2d",
+   "caption": "@klfoltyn I gave you milk and this is how you repay me \ud83d\ude2d #gta6 #alien #gaming #fyp",
+   "judge": {
+    "hook": 7,
+    "payoff": 8,
+    "standalone": 6,
+    "emotion": 8,
+    "share": 7
+   },
+   "why": "cutscene takes the alien away, funny heartbroken reaction",
+   "snap": false
+  },
+  {
+   "name": "04_code_works",
+   "in": 636.0,
+   "out": 657.0,
+   "peak": 643.5,
+   "hook": "The Area 51 code *worked*",
+   "title": "The secret Area 51 door code in GTA 6 actually works",
+   "caption": "@klfoltyn the Area 51 code is real \ud83d\udd13 #gta6 #area51 #gta #fyp",
+   "judge": {
+    "hook": 7,
+    "payoff": 8,
+    "standalone": 6,
+    "emotion": 8,
+    "share": 6
+   },
+   "why": "tries the code, door opens, huge relief"
+  },
+  {
+   "name": "05_jumpscare",
+   "in": 686.0,
+   "out": 708.5,
+   "peak": 704,
+   "hook": "Area 51 basement is *creepy*",
+   "title": "The Area 51 basement in GTA 6 is too dark \ud83d\ude2c",
+   "caption": "@klfoltyn no way I'm going down there alone \ud83d\ude2c #gta6 #area51 #scary #fyp",
+   "judge": {
+    "hook": 6,
+    "payoff": 6,
+    "standalone": 7,
+    "emotion": 7,
+    "share": 6
+   },
+   "why": "dark tunnel build-up into a jumpscare and a self-aware laugh"
+  },
+  {
+   "name": "06_400_uber",
+   "in": 569.5,
+   "out": 586.6,
+   "peak": 575,
+   "hook": "A $400 Uber in *GTA 6*",
+   "title": "The most expensive Uber ever \ud83d\udc80",
+   "caption": "@klfoltyn $400 and the driver couldn't even find him \ud83d\udc80 #gta6 #gta #gaming #fyp",
+   "judge": {
+    "hook": 8,
+    "payoff": 7,
+    "standalone": 9,
+    "emotion": 6,
+    "share": 8
+   },
+   "why": "relatable price shock, then the driver can't find him",
+   "snap": false
+  },
+  {
+   "name": "07_alien_tape",
+   "in": 749.5,
+   "out": 774.0,
+   "peak": 764,
+   "hook": "Area 51 tapes are *weird*",
+   "title": "He found the Area 51 research tape in GTA 6",
+   "caption": "@klfoltyn the Area 51 tape is wild \ud83d\udcfc #gta6 #area51 #gaming #fyp",
+   "judge": {
+    "hook": 6,
+    "payoff": 7,
+    "standalone": 6,
+    "emotion": 6,
+    "share": 7
+   },
+   "why": "lab powers up, the tape plays, funny reading of it"
+  }
+ ]
+}
