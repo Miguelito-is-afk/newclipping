@@ -1,0 +1,140 @@
+{
+ "layout": "auto",
+ "censor": true,
+ "prompt": "GTA 6, myth, myth busted, myth confirmed, Jason, NPC, G-Wagon, alligator, crocodile, Foltyn",
+ "clips": [
+  {
+   "name": "07_myths_real_montage",
+   "cuts": [
+    [
+     179.5,
+     184.0
+    ],
+    [
+     198.3,
+     200.75
+    ],
+    [
+     238.4,
+     248.4
+    ],
+    [
+     716.5,
+     724.45
+    ]
+   ],
+   "hook": "GTA 6 myths that are *REAL*",
+   "title": "3 gta 6 myths that are actually real \ud83d\ude33",
+   "caption": "@klfoltyn these gta 6 myths are REAL \ud83d\ude33 #gta6 #gtamyths #gaming #fyp",
+   "judge": {
+    "hook": 9,
+    "payoff": 9,
+    "standalone": 9,
+    "emotion": 9,
+    "share": 9
+   },
+   "why": "three confirmed myths back to back: snake, god mode NPC, basketball knockdown"
+  },
+  {
+   "name": "08_myths_wrong_montage",
+   "cuts": [
+    [
+     554.9,
+     566.5
+    ],
+    [
+     605.2,
+     614.3
+    ],
+    [
+     794.6,
+     805.0
+    ]
+   ],
+   "hook": "GTA 6 myths gone *wrong*",
+   "title": "gta 6 myths that went horribly wrong \ud83d\udc80",
+   "caption": "@klfoltyn every one of these went wrong \ud83d\udc80 #gta6 #gtamyths #gaming #fyp",
+   "judge": {
+    "hook": 9,
+    "payoff": 9,
+    "standalone": 9,
+    "emotion": 9,
+    "share": 8
+   },
+   "why": "tiger pounce, crocodile attack, cops shoot first: three fails in 30 s",
+   "fix": {
+    "miss": "myth"
+   }
+  },
+  {
+   "name": "09_tiger_fast",
+   "cuts": [
+    [
+     554.9,
+     566.5
+    ],
+    [
+     569.9,
+     573.6
+    ]
+   ],
+   "hook": "Never trust a GTA 6 *tiger*",
+   "title": "never trust a gta 6 tiger \ud83d\udc2f",
+   "caption": "@klfoltyn he really thought the tiger was friendly \ud83d\udc2f #gta6 #gtamyths #gaming #fyp",
+   "judge": {
+    "hook": 9,
+    "payoff": 9,
+    "standalone": 9,
+    "emotion": 8,
+    "share": 8
+   },
+   "why": "straight into the tiger walk-up, pounce in 4 s, myth busted card"
+  },
+  {
+   "name": "10_crocodile_ride",
+   "in": 590.4,
+   "out": 617.7,
+   "snap": false,
+   "hook": "Can you *ride* a GTA 6 crocodile?",
+   "title": "trying to ride a crocodile in gta 6 \ud83d\udc0a",
+   "caption": "@klfoltyn can I ride you? \ud83d\udc0a #gta6 #gtamyths #gaming #fyp",
+   "judge": {
+    "hook": 8,
+    "payoff": 8,
+    "standalone": 9,
+    "emotion": 8,
+    "share": 8
+   },
+   "why": "politely asks a crocodile for a ride, gets attacked"
+  },
+  {
+   "name": "12_car_flip_fail",
+   "cuts": [
+    [
+     846.6,
+     855.7
+    ],
+    [
+     894.0,
+     917.75
+    ]
+   ],
+   "hook": "Flipping cars in GTA 6 is *hard*",
+   "title": "the gta 6 car flip myth was a struggle \ud83d\ude02",
+   "caption": "@klfoltyn how hard can it be to flip a car \ud83d\ude02 #gta6 #gtamyths #gaming #fyp",
+   "judge": {
+    "hook": 7,
+    "payoff": 7,
+    "standalone": 7,
+    "emotion": 7,
+    "share": 7
+   },
+   "why": "every jump lands perfectly, then Jason can't push it over",
+   "fix": {
+    "gone": "tires gone",
+    "Fulton.": "Foltyn.",
+    "Fulton": "Foltyn"
+   }
+  }
+ ]
+}
